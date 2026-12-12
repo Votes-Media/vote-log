@@ -1,6 +1,12 @@
 {
-  "at": "2026-12-11T09:09:14.072037+00:00",
+  "at": "2026-12-12T03:17:42.213055+00:00",
   "reason": "daily",
-  "elections": [],
+  "elections": [
+    {
+      "election_id": "a1890000-0000-4000-8000-0000000000e1",
+      "lines": 2,
+      "fingerprint": "5fb175fa40dd97ebc3674730a9a6883ea1cc24e94de7a74835d511a9c2559cd6"
+    }
+  ],
   "tallies": []
 }
